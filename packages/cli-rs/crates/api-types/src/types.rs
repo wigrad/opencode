@@ -13550,6 +13550,8 @@ pub struct UsageLimitsInfoWorkspace {
     pub name: Option<String>,
     #[serde(rename = "usageURL")]
     pub usage_url: String,
+    #[serde(rename = "goURL")]
+    pub go_url: String,
 }
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize, Default)]

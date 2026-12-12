@@ -353,7 +353,8 @@
       "workspace": {
         "id": "wrk_1",
         "name": "Acme",
-        "usageURL": "https://opencode.ai/console/wrk_1/usage"
+        "usageURL": "https://opencode.ai/console/wrk_1/usage",
+        "goURL": "https://opencode.ai/console/wrk_1/go"
       },
       "budgets": [
         {

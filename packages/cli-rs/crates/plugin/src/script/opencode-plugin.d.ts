@@ -4408,6 +4408,7 @@ declare module "opencode:plugin" {
       id: string
       name?: string
       usageURL: string
+      goURL: string
     }
     go?: UsageLimitsGo
     budgets: UsageLimitsBudget[]

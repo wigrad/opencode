@@ -3131,7 +3131,7 @@ export type ConfigEntry =
 export type AutomationAction = AutomationActionPrompt | AutomationActionCode | AutomationActionShell
 
 export type UsageLimitsInfo = {
-  workspace: { id: string; name?: string; usageURL: string }
+  workspace: { id: string; name?: string; usageURL: string; goURL: string }
   go?: UsageLimitsGo
   budgets: Array<UsageLimitsBudget>
 }

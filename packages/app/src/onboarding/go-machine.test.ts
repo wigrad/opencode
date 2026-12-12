@@ -27,6 +27,7 @@ const workspace = {
   id: "wrk_1",
   name: "Personal",
   usageURL: "https://opencode.ai/console/wrk_1/activity/overview",
+  goURL: "https://opencode.ai/console/wrk_1/go",
 }
 
 const goAllowance = {

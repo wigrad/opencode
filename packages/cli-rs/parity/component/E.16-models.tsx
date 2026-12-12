@@ -126,7 +126,7 @@ export const server = {
     },
   ],
   "/api/experimental/usage/limits": {
-    workspace: { id: "wrk_1", name: "Acme", usageURL: "https://opencode.ai/console/wrk_1/usage" },
+    workspace: { id: "wrk_1", name: "Acme", usageURL: "https://opencode.ai/console/wrk_1/usage", goURL: "https://opencode.ai/console/wrk_1/go" },
     budgets: [
       budget("all", {}),
       budget("sonnet", {
